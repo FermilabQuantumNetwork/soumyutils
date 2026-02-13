@@ -1,0 +1,1064 @@
+# run_id: 20260205161639
+# channel: Channel 0
+# created_local: 2026-02-05 16:16:39.831
+# start_voltage_V: 0
+# stop_voltage_V: 4.5
+# step_voltage_V: 0.1
+# hold_time_s: 2
+# schedule_points: 46
+# [2026-02-05 16:16:39.831] RUN START Channel 0 run_id=20260205161639
+# [2026-02-05 16:16:39.831] logfile: logfiles/20260205161639.log
+# [2026-02-05 16:16:39.831] YIELD | live_v='0.000 V' | progress='0%' | status='Channel 0: preparing…' | done=''
+# --- CSV: voltage timeline (arrived-at timestamps) ---
+datetimestamp,voltage_V
+2026-02-05 16:16:39.833,0.000000000
+# [2026-02-05 16:16:39.833] YIELD | live_v='0.000 V' | progress='—' | status='Channel 0: at start voltage' | done=''
+# [2026-02-05 16:16:39.835] Channel 0: holding at start for 2s
+# [2026-02-05 16:16:39.835] YIELD | live_v='0.000 V' | progress='0%' | status='Channel 0: holding at start…' | done=''
+# start_timestamp: 2026-02-05 16:16:39
+# [2026-02-05 16:16:41.837] Channel 0: start_timestamp=2026-02-05 16:16:39 (t1=2026-02-05 16:16:41.837)
+2026-02-05 16:16:41.945,0.000000000
+# [2026-02-05 16:16:41.945] YIELD | live_v='0.000 V' | progress='1/46' | status='Channel 0: sweeping…' | done=''
+# [2026-02-05 16:16:41.946] Channel 0: set voltage 0.1 (point 2/46)
+2026-02-05 16:16:43.963,0.100000000
+# [2026-02-05 16:16:43.963] YIELD | live_v='0.100 V' | progress='4% (2/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:16:45.965] Channel 0: set voltage 0.2 (point 3/46)
+2026-02-05 16:16:47.980,0.200000000
+# [2026-02-05 16:16:47.980] YIELD | live_v='0.200 V' | progress='7% (3/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:16:49.982] Channel 0: set voltage 0.30000000000000004 (point 4/46)
+2026-02-05 16:16:51.997,0.300000000
+# [2026-02-05 16:16:51.997] YIELD | live_v='0.300 V' | progress='9% (4/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:16:53.998] Channel 0: set voltage 0.4 (point 5/46)
+2026-02-05 16:16:56.012,0.400000000
+# [2026-02-05 16:16:56.012] YIELD | live_v='0.400 V' | progress='11% (5/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:16:58.014] Channel 0: set voltage 0.5 (point 6/46)
+2026-02-05 16:17:00.029,0.500000000
+# [2026-02-05 16:17:00.029] YIELD | live_v='0.500 V' | progress='13% (6/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:02.032] Channel 0: set voltage 0.6000000000000001 (point 7/46)
+2026-02-05 16:17:04.046,0.600000000
+# [2026-02-05 16:17:04.046] YIELD | live_v='0.600 V' | progress='15% (7/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:06.048] Channel 0: set voltage 0.7000000000000001 (point 8/46)
+2026-02-05 16:17:08.062,0.700000000
+# [2026-02-05 16:17:08.062] YIELD | live_v='0.700 V' | progress='17% (8/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:10.065] Channel 0: set voltage 0.8 (point 9/46)
+2026-02-05 16:17:12.080,0.800000000
+# [2026-02-05 16:17:12.081] YIELD | live_v='0.800 V' | progress='20% (9/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:14.082] Channel 0: set voltage 0.9 (point 10/46)
+2026-02-05 16:17:16.096,0.900000000
+# [2026-02-05 16:17:16.097] YIELD | live_v='0.900 V' | progress='22% (10/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:18.098] Channel 0: set voltage 1.0 (point 11/46)
+2026-02-05 16:17:20.112,1.000000000
+# [2026-02-05 16:17:20.112] YIELD | live_v='1.000 V' | progress='24% (11/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:22.113] Channel 0: set voltage 1.1 (point 12/46)
+2026-02-05 16:17:24.130,1.100000000
+# [2026-02-05 16:17:24.130] YIELD | live_v='1.100 V' | progress='26% (12/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:26.132] Channel 0: set voltage 1.2000000000000002 (point 13/46)
+2026-02-05 16:17:28.148,1.200000000
+# [2026-02-05 16:17:28.148] YIELD | live_v='1.200 V' | progress='28% (13/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:30.150] Channel 0: set voltage 1.3 (point 14/46)
+2026-02-05 16:17:32.165,1.300000000
+# [2026-02-05 16:17:32.166] YIELD | live_v='1.300 V' | progress='30% (14/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:34.167] Channel 0: set voltage 1.4000000000000001 (point 15/46)
+2026-02-05 16:17:36.181,1.400000000
+# [2026-02-05 16:17:36.181] YIELD | live_v='1.400 V' | progress='33% (15/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:38.183] Channel 0: set voltage 1.5 (point 16/46)
+2026-02-05 16:17:40.198,1.500000000
+# [2026-02-05 16:17:40.198] YIELD | live_v='1.500 V' | progress='35% (16/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:42.199] Channel 0: set voltage 1.6 (point 17/46)
+2026-02-05 16:17:44.213,1.600000000
+# [2026-02-05 16:17:44.213] YIELD | live_v='1.600 V' | progress='37% (17/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:46.214] Channel 0: set voltage 1.7000000000000002 (point 18/46)
+2026-02-05 16:17:48.228,1.700000000
+# [2026-02-05 16:17:48.228] YIELD | live_v='1.700 V' | progress='39% (18/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:50.230] Channel 0: set voltage 1.8 (point 19/46)
+2026-02-05 16:17:52.245,1.800000000
+# [2026-02-05 16:17:52.245] YIELD | live_v='1.800 V' | progress='41% (19/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:54.247] Channel 0: set voltage 1.9000000000000001 (point 20/46)
+2026-02-05 16:17:56.261,1.900000000
+# [2026-02-05 16:17:56.261] YIELD | live_v='1.900 V' | progress='43% (20/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:17:58.263] Channel 0: set voltage 2.0 (point 21/46)
+2026-02-05 16:18:00.280,2.000000000
+# [2026-02-05 16:18:00.280] YIELD | live_v='2.000 V' | progress='46% (21/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:02.282] Channel 0: set voltage 2.1 (point 22/46)
+2026-02-05 16:18:04.299,2.100000000
+# [2026-02-05 16:18:04.299] YIELD | live_v='2.100 V' | progress='48% (22/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:06.300] Channel 0: set voltage 2.2 (point 23/46)
+2026-02-05 16:18:08.314,2.200000000
+# [2026-02-05 16:18:08.314] YIELD | live_v='2.200 V' | progress='50% (23/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:10.315] Channel 0: set voltage 2.3000000000000003 (point 24/46)
+2026-02-05 16:18:12.329,2.300000000
+# [2026-02-05 16:18:12.329] YIELD | live_v='2.300 V' | progress='52% (24/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:14.330] Channel 0: set voltage 2.4000000000000004 (point 25/46)
+2026-02-05 16:18:16.344,2.400000000
+# [2026-02-05 16:18:16.344] YIELD | live_v='2.400 V' | progress='54% (25/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:18.346] Channel 0: set voltage 2.5 (point 26/46)
+2026-02-05 16:18:20.361,2.500000000
+# [2026-02-05 16:18:20.361] YIELD | live_v='2.500 V' | progress='57% (26/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:22.363] Channel 0: set voltage 2.6 (point 27/46)
+2026-02-05 16:18:24.378,2.600000000
+# [2026-02-05 16:18:24.378] YIELD | live_v='2.600 V' | progress='59% (27/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:26.381] Channel 0: set voltage 2.7 (point 28/46)
+2026-02-05 16:18:28.396,2.700000000
+# [2026-02-05 16:18:28.396] YIELD | live_v='2.700 V' | progress='61% (28/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:30.398] Channel 0: set voltage 2.8000000000000003 (point 29/46)
+2026-02-05 16:18:32.412,2.800000000
+# [2026-02-05 16:18:32.412] YIELD | live_v='2.800 V' | progress='63% (29/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:34.414] Channel 0: set voltage 2.9000000000000004 (point 30/46)
+2026-02-05 16:18:36.428,2.900000000
+# [2026-02-05 16:18:36.428] YIELD | live_v='2.900 V' | progress='65% (30/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:38.430] Channel 0: set voltage 3.0 (point 31/46)
+2026-02-05 16:18:40.445,3.000000000
+# [2026-02-05 16:18:40.445] YIELD | live_v='3.000 V' | progress='67% (31/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:42.446] Channel 0: set voltage 3.1 (point 32/46)
+2026-02-05 16:18:44.461,3.100000000
+# [2026-02-05 16:18:44.461] YIELD | live_v='3.100 V' | progress='70% (32/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:46.462] Channel 0: set voltage 3.2 (point 33/46)
+2026-02-05 16:18:48.479,3.200000000
+# [2026-02-05 16:18:48.479] YIELD | live_v='3.200 V' | progress='72% (33/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:50.480] Channel 0: set voltage 3.3000000000000003 (point 34/46)
+2026-02-05 16:18:52.494,3.300000000
+# [2026-02-05 16:18:52.494] YIELD | live_v='3.300 V' | progress='74% (34/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:54.496] Channel 0: set voltage 3.4000000000000004 (point 35/46)
+2026-02-05 16:18:56.510,3.400000000
+# [2026-02-05 16:18:56.510] YIELD | live_v='3.400 V' | progress='76% (35/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:18:58.512] Channel 0: set voltage 3.5 (point 36/46)
+2026-02-05 16:19:00.528,3.500000000
+# [2026-02-05 16:19:00.528] YIELD | live_v='3.500 V' | progress='78% (36/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:02.529] Channel 0: set voltage 3.6 (point 37/46)
+2026-02-05 16:19:04.543,3.600000000
+# [2026-02-05 16:19:04.543] YIELD | live_v='3.600 V' | progress='80% (37/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:06.545] Channel 0: set voltage 3.7 (point 38/46)
+2026-02-05 16:19:08.558,3.700000000
+# [2026-02-05 16:19:08.558] YIELD | live_v='3.700 V' | progress='83% (38/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:10.560] Channel 0: set voltage 3.8000000000000003 (point 39/46)
+2026-02-05 16:19:12.574,3.800000000
+# [2026-02-05 16:19:12.574] YIELD | live_v='3.800 V' | progress='85% (39/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:14.575] Channel 0: set voltage 3.9000000000000004 (point 40/46)
+2026-02-05 16:19:16.593,3.900000000
+# [2026-02-05 16:19:16.593] YIELD | live_v='3.900 V' | progress='87% (40/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:18.594] Channel 0: set voltage 4.0 (point 41/46)
+2026-02-05 16:19:20.609,4.000000000
+# [2026-02-05 16:19:20.609] YIELD | live_v='4.000 V' | progress='89% (41/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:22.610] Channel 0: set voltage 4.1000000000000005 (point 42/46)
+2026-02-05 16:19:24.623,4.100000000
+# [2026-02-05 16:19:24.623] YIELD | live_v='4.100 V' | progress='91% (42/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:26.625] Channel 0: set voltage 4.2 (point 43/46)
+2026-02-05 16:19:28.639,4.200000000
+# [2026-02-05 16:19:28.639] YIELD | live_v='4.200 V' | progress='93% (43/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:30.640] Channel 0: set voltage 4.3 (point 44/46)
+2026-02-05 16:19:32.654,4.300000000
+# [2026-02-05 16:19:32.655] YIELD | live_v='4.300 V' | progress='96% (44/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:34.656] Channel 0: set voltage 4.4 (point 45/46)
+2026-02-05 16:19:36.670,4.400000000
+# [2026-02-05 16:19:36.670] YIELD | live_v='4.400 V' | progress='98% (45/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 16:19:38.672] Channel 0: set voltage 4.5 (point 46/46)
+2026-02-05 16:19:40.686,4.500000000
+# [2026-02-05 16:19:40.686] YIELD | live_v='4.500 V' | progress='100% (46/46)' | status='Channel 0: holding…' | done=''
+# end_timestamp: 2026-02-05 16:19:42
+# [2026-02-05 16:19:42.687] Channel 0: end_timestamp=2026-02-05 16:19:42
+# [2026-02-05 16:19:42.687] Channel 0: ramping down to 0 V
+# [2026-02-05 16:19:42.687] YIELD | live_v='4.500 V' | progress='—' | status='Channel 0: ramping down…' | done=''
+2026-02-05 16:19:42.895,4.490000000
+# [2026-02-05 16:19:42.895] YIELD | live_v='4.490 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:43.102,4.480000000
+# [2026-02-05 16:19:43.102] YIELD | live_v='4.480 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:43.309,4.470000000
+# [2026-02-05 16:19:43.309] YIELD | live_v='4.470 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:43.517,4.460000000
+# [2026-02-05 16:19:43.517] YIELD | live_v='4.460 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:43.725,4.450000000
+# [2026-02-05 16:19:43.725] YIELD | live_v='4.450 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:43.932,4.440000000
+# [2026-02-05 16:19:43.932] YIELD | live_v='4.440 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:44.139,4.430000000
+# [2026-02-05 16:19:44.139] YIELD | live_v='4.430 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:44.346,4.420000000
+# [2026-02-05 16:19:44.346] YIELD | live_v='4.420 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:44.553,4.410000000
+# [2026-02-05 16:19:44.553] YIELD | live_v='4.410 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:44.760,4.400000000
+# [2026-02-05 16:19:44.760] YIELD | live_v='4.400 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:44.969,4.390000000
+# [2026-02-05 16:19:44.969] YIELD | live_v='4.390 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:45.176,4.380000000
+# [2026-02-05 16:19:45.176] YIELD | live_v='4.380 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:45.385,4.370000000
+# [2026-02-05 16:19:45.385] YIELD | live_v='4.370 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:45.595,4.360000000
+# [2026-02-05 16:19:45.595] YIELD | live_v='4.360 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:45.803,4.350000000
+# [2026-02-05 16:19:45.803] YIELD | live_v='4.350 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:46.011,4.340000000
+# [2026-02-05 16:19:46.011] YIELD | live_v='4.340 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:46.219,4.330000000
+# [2026-02-05 16:19:46.219] YIELD | live_v='4.330 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:46.426,4.320000000
+# [2026-02-05 16:19:46.427] YIELD | live_v='4.320 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:46.633,4.310000000
+# [2026-02-05 16:19:46.634] YIELD | live_v='4.310 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:46.840,4.300000000
+# [2026-02-05 16:19:46.840] YIELD | live_v='4.300 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:47.047,4.290000000
+# [2026-02-05 16:19:47.047] YIELD | live_v='4.290 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:47.255,4.280000000
+# [2026-02-05 16:19:47.255] YIELD | live_v='4.280 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:47.463,4.270000000
+# [2026-02-05 16:19:47.463] YIELD | live_v='4.270 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:47.672,4.260000000
+# [2026-02-05 16:19:47.672] YIELD | live_v='4.260 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:47.882,4.250000000
+# [2026-02-05 16:19:47.882] YIELD | live_v='4.250 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:48.089,4.240000000
+# [2026-02-05 16:19:48.089] YIELD | live_v='4.240 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:48.297,4.230000000
+# [2026-02-05 16:19:48.298] YIELD | live_v='4.230 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:48.505,4.220000000
+# [2026-02-05 16:19:48.505] YIELD | live_v='4.220 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:48.713,4.210000000
+# [2026-02-05 16:19:48.713] YIELD | live_v='4.210 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:48.920,4.200000000
+# [2026-02-05 16:19:48.920] YIELD | live_v='4.200 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:49.127,4.190000000
+# [2026-02-05 16:19:49.127] YIELD | live_v='4.190 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:49.334,4.180000000
+# [2026-02-05 16:19:49.334] YIELD | live_v='4.180 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:49.542,4.170000000
+# [2026-02-05 16:19:49.542] YIELD | live_v='4.170 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:49.750,4.160000000
+# [2026-02-05 16:19:49.750] YIELD | live_v='4.160 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:49.957,4.150000000
+# [2026-02-05 16:19:49.957] YIELD | live_v='4.150 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:50.166,4.140000000
+# [2026-02-05 16:19:50.166] YIELD | live_v='4.140 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:50.374,4.130000000
+# [2026-02-05 16:19:50.374] YIELD | live_v='4.130 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:50.580,4.120000000
+# [2026-02-05 16:19:50.580] YIELD | live_v='4.120 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:50.787,4.110000000
+# [2026-02-05 16:19:50.787] YIELD | live_v='4.110 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:50.995,4.100000000
+# [2026-02-05 16:19:50.995] YIELD | live_v='4.100 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:51.203,4.090000000
+# [2026-02-05 16:19:51.203] YIELD | live_v='4.090 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:51.411,4.080000000
+# [2026-02-05 16:19:51.411] YIELD | live_v='4.080 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:51.619,4.070000000
+# [2026-02-05 16:19:51.619] YIELD | live_v='4.070 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:51.828,4.060000000
+# [2026-02-05 16:19:51.828] YIELD | live_v='4.060 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:52.037,4.050000000
+# [2026-02-05 16:19:52.037] YIELD | live_v='4.050 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:52.245,4.040000000
+# [2026-02-05 16:19:52.245] YIELD | live_v='4.040 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:52.454,4.030000000
+# [2026-02-05 16:19:52.454] YIELD | live_v='4.030 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:52.661,4.020000000
+# [2026-02-05 16:19:52.661] YIELD | live_v='4.020 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:52.868,4.010000000
+# [2026-02-05 16:19:52.869] YIELD | live_v='4.010 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:53.077,4.000000000
+# [2026-02-05 16:19:53.077] YIELD | live_v='4.000 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:53.284,3.990000000
+# [2026-02-05 16:19:53.285] YIELD | live_v='3.990 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:53.492,3.980000000
+# [2026-02-05 16:19:53.492] YIELD | live_v='3.980 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:53.701,3.970000000
+# [2026-02-05 16:19:53.701] YIELD | live_v='3.970 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:53.908,3.960000000
+# [2026-02-05 16:19:53.909] YIELD | live_v='3.960 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:54.117,3.950000000
+# [2026-02-05 16:19:54.117] YIELD | live_v='3.950 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:54.327,3.940000000
+# [2026-02-05 16:19:54.328] YIELD | live_v='3.940 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:54.535,3.930000000
+# [2026-02-05 16:19:54.535] YIELD | live_v='3.930 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:54.743,3.920000000
+# [2026-02-05 16:19:54.743] YIELD | live_v='3.920 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:54.952,3.910000000
+# [2026-02-05 16:19:54.952] YIELD | live_v='3.910 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:55.160,3.900000000
+# [2026-02-05 16:19:55.161] YIELD | live_v='3.900 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:55.370,3.890000000
+# [2026-02-05 16:19:55.370] YIELD | live_v='3.890 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:55.577,3.880000000
+# [2026-02-05 16:19:55.577] YIELD | live_v='3.880 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:55.785,3.870000000
+# [2026-02-05 16:19:55.785] YIELD | live_v='3.870 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:55.993,3.860000000
+# [2026-02-05 16:19:55.993] YIELD | live_v='3.860 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:56.201,3.850000000
+# [2026-02-05 16:19:56.201] YIELD | live_v='3.850 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:56.408,3.840000000
+# [2026-02-05 16:19:56.408] YIELD | live_v='3.840 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:56.617,3.830000000
+# [2026-02-05 16:19:56.617] YIELD | live_v='3.830 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:56.824,3.820000000
+# [2026-02-05 16:19:56.825] YIELD | live_v='3.820 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:57.032,3.810000000
+# [2026-02-05 16:19:57.032] YIELD | live_v='3.810 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:57.240,3.800000000
+# [2026-02-05 16:19:57.240] YIELD | live_v='3.800 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:57.449,3.790000000
+# [2026-02-05 16:19:57.449] YIELD | live_v='3.790 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:57.659,3.780000000
+# [2026-02-05 16:19:57.659] YIELD | live_v='3.780 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:57.867,3.770000000
+# [2026-02-05 16:19:57.867] YIELD | live_v='3.770 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:58.074,3.760000000
+# [2026-02-05 16:19:58.074] YIELD | live_v='3.760 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:58.282,3.750000000
+# [2026-02-05 16:19:58.282] YIELD | live_v='3.750 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:58.489,3.740000000
+# [2026-02-05 16:19:58.489] YIELD | live_v='3.740 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:58.696,3.730000000
+# [2026-02-05 16:19:58.696] YIELD | live_v='3.730 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:58.904,3.720000000
+# [2026-02-05 16:19:58.904] YIELD | live_v='3.720 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:59.111,3.710000000
+# [2026-02-05 16:19:59.111] YIELD | live_v='3.710 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:59.319,3.700000000
+# [2026-02-05 16:19:59.319] YIELD | live_v='3.700 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:59.527,3.690000000
+# [2026-02-05 16:19:59.527] YIELD | live_v='3.690 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:59.734,3.680000000
+# [2026-02-05 16:19:59.734] YIELD | live_v='3.680 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:19:59.943,3.670000000
+# [2026-02-05 16:19:59.943] YIELD | live_v='3.670 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:00.150,3.660000000
+# [2026-02-05 16:20:00.150] YIELD | live_v='3.660 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:00.358,3.650000000
+# [2026-02-05 16:20:00.358] YIELD | live_v='3.650 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:00.565,3.640000000
+# [2026-02-05 16:20:00.565] YIELD | live_v='3.640 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:00.773,3.630000000
+# [2026-02-05 16:20:00.773] YIELD | live_v='3.630 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:00.981,3.620000000
+# [2026-02-05 16:20:00.981] YIELD | live_v='3.620 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:01.191,3.610000000
+# [2026-02-05 16:20:01.191] YIELD | live_v='3.610 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:01.399,3.600000000
+# [2026-02-05 16:20:01.399] YIELD | live_v='3.600 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:01.607,3.590000000
+# [2026-02-05 16:20:01.607] YIELD | live_v='3.590 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:01.814,3.580000000
+# [2026-02-05 16:20:01.814] YIELD | live_v='3.580 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:02.021,3.570000000
+# [2026-02-05 16:20:02.021] YIELD | live_v='3.570 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:02.229,3.560000000
+# [2026-02-05 16:20:02.229] YIELD | live_v='3.560 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:02.437,3.550000000
+# [2026-02-05 16:20:02.437] YIELD | live_v='3.550 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:02.645,3.540000000
+# [2026-02-05 16:20:02.645] YIELD | live_v='3.540 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:02.853,3.530000000
+# [2026-02-05 16:20:02.854] YIELD | live_v='3.530 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:03.062,3.520000000
+# [2026-02-05 16:20:03.062] YIELD | live_v='3.520 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:03.270,3.510000000
+# [2026-02-05 16:20:03.270] YIELD | live_v='3.510 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:03.478,3.500000000
+# [2026-02-05 16:20:03.478] YIELD | live_v='3.500 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:03.688,3.490000000
+# [2026-02-05 16:20:03.688] YIELD | live_v='3.490 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:03.896,3.480000000
+# [2026-02-05 16:20:03.896] YIELD | live_v='3.480 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:04.103,3.470000000
+# [2026-02-05 16:20:04.103] YIELD | live_v='3.470 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:04.310,3.460000000
+# [2026-02-05 16:20:04.310] YIELD | live_v='3.460 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:04.517,3.450000000
+# [2026-02-05 16:20:04.517] YIELD | live_v='3.450 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:04.724,3.440000000
+# [2026-02-05 16:20:04.724] YIELD | live_v='3.440 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:04.933,3.430000000
+# [2026-02-05 16:20:04.933] YIELD | live_v='3.430 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:05.142,3.420000000
+# [2026-02-05 16:20:05.142] YIELD | live_v='3.420 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:05.351,3.410000000
+# [2026-02-05 16:20:05.351] YIELD | live_v='3.410 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:05.559,3.400000000
+# [2026-02-05 16:20:05.559] YIELD | live_v='3.400 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:05.767,3.390000000
+# [2026-02-05 16:20:05.767] YIELD | live_v='3.390 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:05.977,3.380000000
+# [2026-02-05 16:20:05.977] YIELD | live_v='3.380 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:06.184,3.370000000
+# [2026-02-05 16:20:06.185] YIELD | live_v='3.370 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:06.393,3.360000000
+# [2026-02-05 16:20:06.393] YIELD | live_v='3.360 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:06.601,3.350000000
+# [2026-02-05 16:20:06.601] YIELD | live_v='3.350 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:06.809,3.340000000
+# [2026-02-05 16:20:06.809] YIELD | live_v='3.340 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:07.017,3.330000000
+# [2026-02-05 16:20:07.017] YIELD | live_v='3.330 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:07.226,3.320000000
+# [2026-02-05 16:20:07.226] YIELD | live_v='3.320 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:07.435,3.310000000
+# [2026-02-05 16:20:07.435] YIELD | live_v='3.310 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:07.644,3.300000000
+# [2026-02-05 16:20:07.644] YIELD | live_v='3.300 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:07.852,3.290000000
+# [2026-02-05 16:20:07.852] YIELD | live_v='3.290 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:08.060,3.280000000
+# [2026-02-05 16:20:08.060] YIELD | live_v='3.280 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:08.267,3.270000000
+# [2026-02-05 16:20:08.267] YIELD | live_v='3.270 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:08.474,3.260000000
+# [2026-02-05 16:20:08.474] YIELD | live_v='3.260 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:08.681,3.250000000
+# [2026-02-05 16:20:08.682] YIELD | live_v='3.250 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:08.888,3.240000000
+# [2026-02-05 16:20:08.888] YIELD | live_v='3.240 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:09.097,3.230000000
+# [2026-02-05 16:20:09.097] YIELD | live_v='3.230 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:09.305,3.220000000
+# [2026-02-05 16:20:09.305] YIELD | live_v='3.220 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:09.513,3.210000000
+# [2026-02-05 16:20:09.513] YIELD | live_v='3.210 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:09.720,3.200000000
+# [2026-02-05 16:20:09.720] YIELD | live_v='3.200 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:09.927,3.190000000
+# [2026-02-05 16:20:09.927] YIELD | live_v='3.190 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:10.135,3.180000000
+# [2026-02-05 16:20:10.135] YIELD | live_v='3.180 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:10.342,3.170000000
+# [2026-02-05 16:20:10.342] YIELD | live_v='3.170 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:10.549,3.160000000
+# [2026-02-05 16:20:10.549] YIELD | live_v='3.160 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:10.757,3.150000000
+# [2026-02-05 16:20:10.757] YIELD | live_v='3.150 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:10.964,3.140000000
+# [2026-02-05 16:20:10.964] YIELD | live_v='3.140 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:11.172,3.130000000
+# [2026-02-05 16:20:11.172] YIELD | live_v='3.130 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:11.381,3.120000000
+# [2026-02-05 16:20:11.381] YIELD | live_v='3.120 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:11.589,3.110000000
+# [2026-02-05 16:20:11.589] YIELD | live_v='3.110 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:11.795,3.100000000
+# [2026-02-05 16:20:11.795] YIELD | live_v='3.100 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:12.004,3.090000000
+# [2026-02-05 16:20:12.004] YIELD | live_v='3.090 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:12.211,3.080000000
+# [2026-02-05 16:20:12.211] YIELD | live_v='3.080 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:12.420,3.070000000
+# [2026-02-05 16:20:12.420] YIELD | live_v='3.070 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:12.627,3.060000000
+# [2026-02-05 16:20:12.627] YIELD | live_v='3.060 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:12.834,3.050000000
+# [2026-02-05 16:20:12.834] YIELD | live_v='3.050 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:13.041,3.040000000
+# [2026-02-05 16:20:13.041] YIELD | live_v='3.040 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:13.248,3.030000000
+# [2026-02-05 16:20:13.248] YIELD | live_v='3.030 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:13.456,3.020000000
+# [2026-02-05 16:20:13.456] YIELD | live_v='3.020 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:13.665,3.010000000
+# [2026-02-05 16:20:13.665] YIELD | live_v='3.010 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:13.872,3.000000000
+# [2026-02-05 16:20:13.872] YIELD | live_v='3.000 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:14.081,2.990000000
+# [2026-02-05 16:20:14.081] YIELD | live_v='2.990 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:14.289,2.980000000
+# [2026-02-05 16:20:14.289] YIELD | live_v='2.980 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:14.498,2.970000000
+# [2026-02-05 16:20:14.498] YIELD | live_v='2.970 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:14.705,2.960000000
+# [2026-02-05 16:20:14.705] YIELD | live_v='2.960 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:14.912,2.950000000
+# [2026-02-05 16:20:14.913] YIELD | live_v='2.950 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:15.121,2.940000000
+# [2026-02-05 16:20:15.121] YIELD | live_v='2.940 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:15.329,2.930000000
+# [2026-02-05 16:20:15.329] YIELD | live_v='2.930 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:15.536,2.920000000
+# [2026-02-05 16:20:15.536] YIELD | live_v='2.920 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:15.743,2.910000000
+# [2026-02-05 16:20:15.743] YIELD | live_v='2.910 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:15.950,2.900000000
+# [2026-02-05 16:20:15.950] YIELD | live_v='2.900 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:16.157,2.890000000
+# [2026-02-05 16:20:16.157] YIELD | live_v='2.890 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:16.366,2.880000000
+# [2026-02-05 16:20:16.366] YIELD | live_v='2.880 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:16.574,2.870000000
+# [2026-02-05 16:20:16.574] YIELD | live_v='2.870 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:16.783,2.860000000
+# [2026-02-05 16:20:16.783] YIELD | live_v='2.860 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:16.990,2.850000000
+# [2026-02-05 16:20:16.990] YIELD | live_v='2.850 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:17.197,2.840000000
+# [2026-02-05 16:20:17.197] YIELD | live_v='2.840 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:17.404,2.830000000
+# [2026-02-05 16:20:17.404] YIELD | live_v='2.830 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:17.611,2.820000000
+# [2026-02-05 16:20:17.612] YIELD | live_v='2.820 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:17.818,2.810000000
+# [2026-02-05 16:20:17.819] YIELD | live_v='2.810 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:18.026,2.800000000
+# [2026-02-05 16:20:18.027] YIELD | live_v='2.800 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:18.236,2.790000000
+# [2026-02-05 16:20:18.236] YIELD | live_v='2.790 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:18.443,2.780000000
+# [2026-02-05 16:20:18.443] YIELD | live_v='2.780 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:18.649,2.770000000
+# [2026-02-05 16:20:18.649] YIELD | live_v='2.770 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:18.856,2.760000000
+# [2026-02-05 16:20:18.856] YIELD | live_v='2.760 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:19.064,2.750000000
+# [2026-02-05 16:20:19.064] YIELD | live_v='2.750 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:19.273,2.740000000
+# [2026-02-05 16:20:19.273] YIELD | live_v='2.740 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:19.482,2.730000000
+# [2026-02-05 16:20:19.482] YIELD | live_v='2.730 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:19.689,2.720000000
+# [2026-02-05 16:20:19.689] YIELD | live_v='2.720 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:19.899,2.710000000
+# [2026-02-05 16:20:19.899] YIELD | live_v='2.710 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:20.107,2.700000000
+# [2026-02-05 16:20:20.108] YIELD | live_v='2.700 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:20.321,2.690000000
+# [2026-02-05 16:20:20.321] YIELD | live_v='2.690 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:20.531,2.680000000
+# [2026-02-05 16:20:20.531] YIELD | live_v='2.680 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:20.739,2.670000000
+# [2026-02-05 16:20:20.739] YIELD | live_v='2.670 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:20.947,2.660000000
+# [2026-02-05 16:20:20.947] YIELD | live_v='2.660 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:21.155,2.650000000
+# [2026-02-05 16:20:21.155] YIELD | live_v='2.650 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:21.362,2.640000000
+# [2026-02-05 16:20:21.362] YIELD | live_v='2.640 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:21.570,2.630000000
+# [2026-02-05 16:20:21.570] YIELD | live_v='2.630 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:21.776,2.620000000
+# [2026-02-05 16:20:21.776] YIELD | live_v='2.620 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:21.984,2.610000000
+# [2026-02-05 16:20:21.984] YIELD | live_v='2.610 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:22.191,2.600000000
+# [2026-02-05 16:20:22.192] YIELD | live_v='2.600 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:22.400,2.590000000
+# [2026-02-05 16:20:22.401] YIELD | live_v='2.590 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:22.608,2.580000000
+# [2026-02-05 16:20:22.608] YIELD | live_v='2.580 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:22.815,2.570000000
+# [2026-02-05 16:20:22.815] YIELD | live_v='2.570 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:23.024,2.560000000
+# [2026-02-05 16:20:23.024] YIELD | live_v='2.560 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:23.232,2.550000000
+# [2026-02-05 16:20:23.232] YIELD | live_v='2.550 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:23.439,2.540000000
+# [2026-02-05 16:20:23.439] YIELD | live_v='2.540 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:23.646,2.530000000
+# [2026-02-05 16:20:23.646] YIELD | live_v='2.530 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:23.853,2.520000000
+# [2026-02-05 16:20:23.853] YIELD | live_v='2.520 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:24.062,2.510000000
+# [2026-02-05 16:20:24.062] YIELD | live_v='2.510 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:24.270,2.500000000
+# [2026-02-05 16:20:24.270] YIELD | live_v='2.500 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:24.477,2.490000000
+# [2026-02-05 16:20:24.477] YIELD | live_v='2.490 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:24.684,2.480000000
+# [2026-02-05 16:20:24.684] YIELD | live_v='2.480 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:24.893,2.470000000
+# [2026-02-05 16:20:24.893] YIELD | live_v='2.470 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:25.102,2.460000000
+# [2026-02-05 16:20:25.102] YIELD | live_v='2.460 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:25.311,2.450000000
+# [2026-02-05 16:20:25.311] YIELD | live_v='2.450 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:25.518,2.440000000
+# [2026-02-05 16:20:25.518] YIELD | live_v='2.440 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:25.728,2.430000000
+# [2026-02-05 16:20:25.728] YIELD | live_v='2.430 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:25.936,2.420000000
+# [2026-02-05 16:20:25.936] YIELD | live_v='2.420 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:26.142,2.410000000
+# [2026-02-05 16:20:26.142] YIELD | live_v='2.410 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:26.351,2.400000000
+# [2026-02-05 16:20:26.351] YIELD | live_v='2.400 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:26.559,2.390000000
+# [2026-02-05 16:20:26.559] YIELD | live_v='2.390 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:26.767,2.380000000
+# [2026-02-05 16:20:26.767] YIELD | live_v='2.380 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:26.974,2.370000000
+# [2026-02-05 16:20:26.975] YIELD | live_v='2.370 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:27.183,2.360000000
+# [2026-02-05 16:20:27.183] YIELD | live_v='2.360 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:27.390,2.350000000
+# [2026-02-05 16:20:27.390] YIELD | live_v='2.350 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:27.597,2.340000000
+# [2026-02-05 16:20:27.597] YIELD | live_v='2.340 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:27.804,2.330000000
+# [2026-02-05 16:20:27.804] YIELD | live_v='2.330 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:28.012,2.320000000
+# [2026-02-05 16:20:28.012] YIELD | live_v='2.320 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:28.220,2.310000000
+# [2026-02-05 16:20:28.220] YIELD | live_v='2.310 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:28.428,2.300000000
+# [2026-02-05 16:20:28.428] YIELD | live_v='2.300 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:28.635,2.290000000
+# [2026-02-05 16:20:28.635] YIELD | live_v='2.290 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:28.842,2.280000000
+# [2026-02-05 16:20:28.842] YIELD | live_v='2.280 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:29.050,2.270000000
+# [2026-02-05 16:20:29.050] YIELD | live_v='2.270 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:29.259,2.260000000
+# [2026-02-05 16:20:29.259] YIELD | live_v='2.260 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:29.467,2.250000000
+# [2026-02-05 16:20:29.467] YIELD | live_v='2.250 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:29.674,2.240000000
+# [2026-02-05 16:20:29.674] YIELD | live_v='2.240 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:29.883,2.230000000
+# [2026-02-05 16:20:29.883] YIELD | live_v='2.230 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:30.092,2.220000000
+# [2026-02-05 16:20:30.092] YIELD | live_v='2.220 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:30.300,2.210000000
+# [2026-02-05 16:20:30.300] YIELD | live_v='2.210 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:30.507,2.200000000
+# [2026-02-05 16:20:30.507] YIELD | live_v='2.200 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:30.716,2.190000000
+# [2026-02-05 16:20:30.716] YIELD | live_v='2.190 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:30.923,2.180000000
+# [2026-02-05 16:20:30.923] YIELD | live_v='2.180 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:31.130,2.170000000
+# [2026-02-05 16:20:31.130] YIELD | live_v='2.170 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:31.338,2.160000000
+# [2026-02-05 16:20:31.338] YIELD | live_v='2.160 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:31.547,2.150000000
+# [2026-02-05 16:20:31.547] YIELD | live_v='2.150 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:31.756,2.140000000
+# [2026-02-05 16:20:31.756] YIELD | live_v='2.140 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:31.965,2.130000000
+# [2026-02-05 16:20:31.965] YIELD | live_v='2.130 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:32.172,2.120000000
+# [2026-02-05 16:20:32.172] YIELD | live_v='2.120 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:32.381,2.110000000
+# [2026-02-05 16:20:32.381] YIELD | live_v='2.110 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:32.588,2.100000000
+# [2026-02-05 16:20:32.588] YIELD | live_v='2.100 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:32.795,2.090000000
+# [2026-02-05 16:20:32.795] YIELD | live_v='2.090 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:33.004,2.080000000
+# [2026-02-05 16:20:33.004] YIELD | live_v='2.080 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:33.214,2.070000000
+# [2026-02-05 16:20:33.214] YIELD | live_v='2.070 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:33.422,2.060000000
+# [2026-02-05 16:20:33.423] YIELD | live_v='2.060 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:33.629,2.050000000
+# [2026-02-05 16:20:33.629] YIELD | live_v='2.050 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:33.836,2.040000000
+# [2026-02-05 16:20:33.836] YIELD | live_v='2.040 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:34.042,2.030000000
+# [2026-02-05 16:20:34.042] YIELD | live_v='2.030 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:34.250,2.020000000
+# [2026-02-05 16:20:34.251] YIELD | live_v='2.020 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:34.459,2.010000000
+# [2026-02-05 16:20:34.459] YIELD | live_v='2.010 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:34.666,2.000000000
+# [2026-02-05 16:20:34.666] YIELD | live_v='2.000 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:34.874,1.990000000
+# [2026-02-05 16:20:34.874] YIELD | live_v='1.990 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:35.082,1.980000000
+# [2026-02-05 16:20:35.082] YIELD | live_v='1.980 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:35.289,1.970000000
+# [2026-02-05 16:20:35.289] YIELD | live_v='1.970 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:35.496,1.960000000
+# [2026-02-05 16:20:35.496] YIELD | live_v='1.960 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:35.704,1.950000000
+# [2026-02-05 16:20:35.704] YIELD | live_v='1.950 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:35.911,1.940000000
+# [2026-02-05 16:20:35.911] YIELD | live_v='1.940 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:36.118,1.930000000
+# [2026-02-05 16:20:36.118] YIELD | live_v='1.930 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:36.325,1.920000000
+# [2026-02-05 16:20:36.326] YIELD | live_v='1.920 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:36.533,1.910000000
+# [2026-02-05 16:20:36.533] YIELD | live_v='1.910 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:36.741,1.900000000
+# [2026-02-05 16:20:36.741] YIELD | live_v='1.900 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:36.947,1.890000000
+# [2026-02-05 16:20:36.947] YIELD | live_v='1.890 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:37.155,1.880000000
+# [2026-02-05 16:20:37.155] YIELD | live_v='1.880 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:37.363,1.870000000
+# [2026-02-05 16:20:37.363] YIELD | live_v='1.870 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:37.571,1.860000000
+# [2026-02-05 16:20:37.571] YIELD | live_v='1.860 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:37.779,1.850000000
+# [2026-02-05 16:20:37.779] YIELD | live_v='1.850 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:37.988,1.840000000
+# [2026-02-05 16:20:37.988] YIELD | live_v='1.840 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:38.194,1.830000000
+# [2026-02-05 16:20:38.194] YIELD | live_v='1.830 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:38.404,1.820000000
+# [2026-02-05 16:20:38.404] YIELD | live_v='1.820 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:38.612,1.810000000
+# [2026-02-05 16:20:38.612] YIELD | live_v='1.810 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:38.819,1.800000000
+# [2026-02-05 16:20:38.819] YIELD | live_v='1.800 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:39.026,1.790000000
+# [2026-02-05 16:20:39.027] YIELD | live_v='1.790 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:39.235,1.780000000
+# [2026-02-05 16:20:39.235] YIELD | live_v='1.780 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:39.443,1.770000000
+# [2026-02-05 16:20:39.443] YIELD | live_v='1.770 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:39.651,1.760000000
+# [2026-02-05 16:20:39.651] YIELD | live_v='1.760 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:39.858,1.750000000
+# [2026-02-05 16:20:39.858] YIELD | live_v='1.750 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:40.065,1.740000000
+# [2026-02-05 16:20:40.065] YIELD | live_v='1.740 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:40.272,1.730000000
+# [2026-02-05 16:20:40.272] YIELD | live_v='1.730 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:40.481,1.720000000
+# [2026-02-05 16:20:40.481] YIELD | live_v='1.720 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:40.688,1.710000000
+# [2026-02-05 16:20:40.688] YIELD | live_v='1.710 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:40.895,1.700000000
+# [2026-02-05 16:20:40.895] YIELD | live_v='1.700 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:41.104,1.690000000
+# [2026-02-05 16:20:41.104] YIELD | live_v='1.690 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:41.311,1.680000000
+# [2026-02-05 16:20:41.311] YIELD | live_v='1.680 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:41.520,1.670000000
+# [2026-02-05 16:20:41.520] YIELD | live_v='1.670 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:41.726,1.660000000
+# [2026-02-05 16:20:41.727] YIELD | live_v='1.660 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:41.934,1.650000000
+# [2026-02-05 16:20:41.934] YIELD | live_v='1.650 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:42.142,1.640000000
+# [2026-02-05 16:20:42.142] YIELD | live_v='1.640 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:42.350,1.630000000
+# [2026-02-05 16:20:42.350] YIELD | live_v='1.630 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:42.557,1.620000000
+# [2026-02-05 16:20:42.557] YIELD | live_v='1.620 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:42.763,1.610000000
+# [2026-02-05 16:20:42.763] YIELD | live_v='1.610 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:42.970,1.600000000
+# [2026-02-05 16:20:42.970] YIELD | live_v='1.600 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:43.178,1.590000000
+# [2026-02-05 16:20:43.178] YIELD | live_v='1.590 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:43.386,1.580000000
+# [2026-02-05 16:20:43.386] YIELD | live_v='1.580 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:43.593,1.570000000
+# [2026-02-05 16:20:43.593] YIELD | live_v='1.570 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:43.801,1.560000000
+# [2026-02-05 16:20:43.801] YIELD | live_v='1.560 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:44.011,1.550000000
+# [2026-02-05 16:20:44.011] YIELD | live_v='1.550 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:44.219,1.540000000
+# [2026-02-05 16:20:44.219] YIELD | live_v='1.540 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:44.427,1.530000000
+# [2026-02-05 16:20:44.427] YIELD | live_v='1.530 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:44.635,1.520000000
+# [2026-02-05 16:20:44.635] YIELD | live_v='1.520 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:44.843,1.510000000
+# [2026-02-05 16:20:44.843] YIELD | live_v='1.510 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:45.052,1.500000000
+# [2026-02-05 16:20:45.052] YIELD | live_v='1.500 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:45.259,1.490000000
+# [2026-02-05 16:20:45.260] YIELD | live_v='1.490 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:45.466,1.480000000
+# [2026-02-05 16:20:45.467] YIELD | live_v='1.480 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:45.675,1.470000000
+# [2026-02-05 16:20:45.675] YIELD | live_v='1.470 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:45.883,1.460000000
+# [2026-02-05 16:20:45.883] YIELD | live_v='1.460 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:46.091,1.450000000
+# [2026-02-05 16:20:46.091] YIELD | live_v='1.450 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:46.300,1.440000000
+# [2026-02-05 16:20:46.300] YIELD | live_v='1.440 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:46.509,1.430000000
+# [2026-02-05 16:20:46.509] YIELD | live_v='1.430 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:46.716,1.420000000
+# [2026-02-05 16:20:46.716] YIELD | live_v='1.420 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:46.924,1.410000000
+# [2026-02-05 16:20:46.925] YIELD | live_v='1.410 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:47.133,1.400000000
+# [2026-02-05 16:20:47.133] YIELD | live_v='1.400 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:47.340,1.390000000
+# [2026-02-05 16:20:47.340] YIELD | live_v='1.390 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:47.549,1.380000000
+# [2026-02-05 16:20:47.549] YIELD | live_v='1.380 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:47.759,1.370000000
+# [2026-02-05 16:20:47.759] YIELD | live_v='1.370 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:47.968,1.360000000
+# [2026-02-05 16:20:47.968] YIELD | live_v='1.360 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:48.176,1.350000000
+# [2026-02-05 16:20:48.176] YIELD | live_v='1.350 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:48.384,1.340000000
+# [2026-02-05 16:20:48.384] YIELD | live_v='1.340 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:48.593,1.330000000
+# [2026-02-05 16:20:48.593] YIELD | live_v='1.330 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:48.801,1.320000000
+# [2026-02-05 16:20:48.801] YIELD | live_v='1.320 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:49.008,1.310000000
+# [2026-02-05 16:20:49.008] YIELD | live_v='1.310 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:49.215,1.300000000
+# [2026-02-05 16:20:49.215] YIELD | live_v='1.300 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:49.424,1.290000000
+# [2026-02-05 16:20:49.424] YIELD | live_v='1.290 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:49.632,1.280000000
+# [2026-02-05 16:20:49.633] YIELD | live_v='1.280 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:49.840,1.270000000
+# [2026-02-05 16:20:49.840] YIELD | live_v='1.270 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:50.047,1.260000000
+# [2026-02-05 16:20:50.047] YIELD | live_v='1.260 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:50.253,1.250000000
+# [2026-02-05 16:20:50.253] YIELD | live_v='1.250 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:50.461,1.240000000
+# [2026-02-05 16:20:50.461] YIELD | live_v='1.240 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:50.670,1.230000000
+# [2026-02-05 16:20:50.670] YIELD | live_v='1.230 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:50.878,1.220000000
+# [2026-02-05 16:20:50.878] YIELD | live_v='1.220 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:51.086,1.210000000
+# [2026-02-05 16:20:51.086] YIELD | live_v='1.210 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:51.292,1.200000000
+# [2026-02-05 16:20:51.292] YIELD | live_v='1.200 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:51.499,1.190000000
+# [2026-02-05 16:20:51.499] YIELD | live_v='1.190 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:51.707,1.180000000
+# [2026-02-05 16:20:51.707] YIELD | live_v='1.180 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:51.915,1.170000000
+# [2026-02-05 16:20:51.915] YIELD | live_v='1.170 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:52.122,1.160000000
+# [2026-02-05 16:20:52.122] YIELD | live_v='1.160 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:52.330,1.150000000
+# [2026-02-05 16:20:52.330] YIELD | live_v='1.150 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:52.537,1.140000000
+# [2026-02-05 16:20:52.537] YIELD | live_v='1.140 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:52.746,1.130000000
+# [2026-02-05 16:20:52.746] YIELD | live_v='1.130 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:52.954,1.120000000
+# [2026-02-05 16:20:52.954] YIELD | live_v='1.120 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:53.161,1.110000000
+# [2026-02-05 16:20:53.161] YIELD | live_v='1.110 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:53.368,1.100000000
+# [2026-02-05 16:20:53.368] YIELD | live_v='1.100 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:53.576,1.090000000
+# [2026-02-05 16:20:53.576] YIELD | live_v='1.090 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:53.785,1.080000000
+# [2026-02-05 16:20:53.785] YIELD | live_v='1.080 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:53.993,1.070000000
+# [2026-02-05 16:20:53.993] YIELD | live_v='1.070 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:54.201,1.060000000
+# [2026-02-05 16:20:54.201] YIELD | live_v='1.060 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:54.409,1.050000000
+# [2026-02-05 16:20:54.409] YIELD | live_v='1.050 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:54.617,1.040000000
+# [2026-02-05 16:20:54.617] YIELD | live_v='1.040 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:54.824,1.030000000
+# [2026-02-05 16:20:54.824] YIELD | live_v='1.030 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:55.032,1.020000000
+# [2026-02-05 16:20:55.032] YIELD | live_v='1.020 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:55.241,1.010000000
+# [2026-02-05 16:20:55.241] YIELD | live_v='1.010 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:55.449,1.000000000
+# [2026-02-05 16:20:55.449] YIELD | live_v='1.000 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:55.657,0.990000000
+# [2026-02-05 16:20:55.657] YIELD | live_v='0.990 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:55.866,0.980000000
+# [2026-02-05 16:20:55.866] YIELD | live_v='0.980 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:56.073,0.970000000
+# [2026-02-05 16:20:56.073] YIELD | live_v='0.970 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:56.283,0.960000000
+# [2026-02-05 16:20:56.283] YIELD | live_v='0.960 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:56.491,0.950000000
+# [2026-02-05 16:20:56.491] YIELD | live_v='0.950 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:56.699,0.940000000
+# [2026-02-05 16:20:56.699] YIELD | live_v='0.940 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:56.906,0.930000000
+# [2026-02-05 16:20:56.906] YIELD | live_v='0.930 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:57.113,0.920000000
+# [2026-02-05 16:20:57.113] YIELD | live_v='0.920 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:57.322,0.910000000
+# [2026-02-05 16:20:57.322] YIELD | live_v='0.910 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:57.531,0.900000000
+# [2026-02-05 16:20:57.531] YIELD | live_v='0.900 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:57.738,0.890000000
+# [2026-02-05 16:20:57.738] YIELD | live_v='0.890 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:57.945,0.880000000
+# [2026-02-05 16:20:57.946] YIELD | live_v='0.880 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:58.153,0.870000000
+# [2026-02-05 16:20:58.153] YIELD | live_v='0.870 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:58.362,0.860000000
+# [2026-02-05 16:20:58.362] YIELD | live_v='0.860 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:58.570,0.850000000
+# [2026-02-05 16:20:58.570] YIELD | live_v='0.850 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:58.777,0.840000000
+# [2026-02-05 16:20:58.777] YIELD | live_v='0.840 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:58.983,0.830000000
+# [2026-02-05 16:20:58.983] YIELD | live_v='0.830 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:59.192,0.820000000
+# [2026-02-05 16:20:59.192] YIELD | live_v='0.820 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:59.399,0.810000000
+# [2026-02-05 16:20:59.399] YIELD | live_v='0.810 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:59.606,0.800000000
+# [2026-02-05 16:20:59.606] YIELD | live_v='0.800 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:20:59.815,0.790000000
+# [2026-02-05 16:20:59.815] YIELD | live_v='0.790 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:00.022,0.780000000
+# [2026-02-05 16:21:00.022] YIELD | live_v='0.780 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:00.230,0.770000000
+# [2026-02-05 16:21:00.230] YIELD | live_v='0.770 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:00.438,0.760000000
+# [2026-02-05 16:21:00.438] YIELD | live_v='0.760 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:00.646,0.750000000
+# [2026-02-05 16:21:00.646] YIELD | live_v='0.750 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:00.853,0.740000000
+# [2026-02-05 16:21:00.853] YIELD | live_v='0.740 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:01.062,0.730000000
+# [2026-02-05 16:21:01.062] YIELD | live_v='0.730 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:01.270,0.720000000
+# [2026-02-05 16:21:01.270] YIELD | live_v='0.720 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:01.477,0.710000000
+# [2026-02-05 16:21:01.477] YIELD | live_v='0.710 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:01.686,0.700000000
+# [2026-02-05 16:21:01.686] YIELD | live_v='0.700 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:01.894,0.690000000
+# [2026-02-05 16:21:01.894] YIELD | live_v='0.690 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:02.101,0.680000000
+# [2026-02-05 16:21:02.101] YIELD | live_v='0.680 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:02.310,0.670000000
+# [2026-02-05 16:21:02.310] YIELD | live_v='0.670 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:02.517,0.660000000
+# [2026-02-05 16:21:02.517] YIELD | live_v='0.660 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:02.724,0.650000000
+# [2026-02-05 16:21:02.724] YIELD | live_v='0.650 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:02.931,0.640000000
+# [2026-02-05 16:21:02.931] YIELD | live_v='0.640 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:03.138,0.630000000
+# [2026-02-05 16:21:03.138] YIELD | live_v='0.630 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:03.346,0.620000000
+# [2026-02-05 16:21:03.346] YIELD | live_v='0.620 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:03.556,0.610000000
+# [2026-02-05 16:21:03.556] YIELD | live_v='0.610 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:03.762,0.600000000
+# [2026-02-05 16:21:03.762] YIELD | live_v='0.600 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:03.971,0.590000000
+# [2026-02-05 16:21:03.971] YIELD | live_v='0.590 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:04.180,0.580000000
+# [2026-02-05 16:21:04.180] YIELD | live_v='0.580 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:04.386,0.570000000
+# [2026-02-05 16:21:04.386] YIELD | live_v='0.570 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:04.595,0.560000000
+# [2026-02-05 16:21:04.595] YIELD | live_v='0.560 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:04.804,0.550000000
+# [2026-02-05 16:21:04.804] YIELD | live_v='0.550 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:05.011,0.540000000
+# [2026-02-05 16:21:05.011] YIELD | live_v='0.540 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:05.218,0.530000000
+# [2026-02-05 16:21:05.218] YIELD | live_v='0.530 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:05.426,0.520000000
+# [2026-02-05 16:21:05.426] YIELD | live_v='0.520 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:05.633,0.510000000
+# [2026-02-05 16:21:05.633] YIELD | live_v='0.510 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:05.840,0.500000000
+# [2026-02-05 16:21:05.840] YIELD | live_v='0.500 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:06.049,0.490000000
+# [2026-02-05 16:21:06.049] YIELD | live_v='0.490 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:06.256,0.480000000
+# [2026-02-05 16:21:06.256] YIELD | live_v='0.480 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:06.465,0.470000000
+# [2026-02-05 16:21:06.465] YIELD | live_v='0.470 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:06.673,0.460000000
+# [2026-02-05 16:21:06.673] YIELD | live_v='0.460 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:06.880,0.450000000
+# [2026-02-05 16:21:06.880] YIELD | live_v='0.450 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:07.087,0.440000000
+# [2026-02-05 16:21:07.087] YIELD | live_v='0.440 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:07.296,0.430000000
+# [2026-02-05 16:21:07.296] YIELD | live_v='0.430 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:07.503,0.420000000
+# [2026-02-05 16:21:07.503] YIELD | live_v='0.420 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:07.710,0.410000000
+# [2026-02-05 16:21:07.710] YIELD | live_v='0.410 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:07.917,0.400000000
+# [2026-02-05 16:21:07.917] YIELD | live_v='0.400 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:08.125,0.390000000
+# [2026-02-05 16:21:08.125] YIELD | live_v='0.390 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:08.334,0.380000000
+# [2026-02-05 16:21:08.334] YIELD | live_v='0.380 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:08.543,0.370000000
+# [2026-02-05 16:21:08.543] YIELD | live_v='0.370 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:08.750,0.360000000
+# [2026-02-05 16:21:08.750] YIELD | live_v='0.360 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:08.957,0.350000000
+# [2026-02-05 16:21:08.957] YIELD | live_v='0.350 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:09.166,0.340000000
+# [2026-02-05 16:21:09.166] YIELD | live_v='0.340 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:09.374,0.330000000
+# [2026-02-05 16:21:09.374] YIELD | live_v='0.330 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:09.582,0.320000000
+# [2026-02-05 16:21:09.582] YIELD | live_v='0.320 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:09.789,0.310000000
+# [2026-02-05 16:21:09.789] YIELD | live_v='0.310 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:09.996,0.300000000
+# [2026-02-05 16:21:09.996] YIELD | live_v='0.300 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:10.203,0.290000000
+# [2026-02-05 16:21:10.203] YIELD | live_v='0.290 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:10.410,0.280000000
+# [2026-02-05 16:21:10.410] YIELD | live_v='0.280 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:10.618,0.270000000
+# [2026-02-05 16:21:10.618] YIELD | live_v='0.270 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:10.825,0.260000000
+# [2026-02-05 16:21:10.825] YIELD | live_v='0.260 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:11.032,0.250000000
+# [2026-02-05 16:21:11.032] YIELD | live_v='0.250 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:11.240,0.240000000
+# [2026-02-05 16:21:11.240] YIELD | live_v='0.240 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:11.449,0.230000000
+# [2026-02-05 16:21:11.449] YIELD | live_v='0.230 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:11.656,0.220000000
+# [2026-02-05 16:21:11.656] YIELD | live_v='0.220 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:11.863,0.210000000
+# [2026-02-05 16:21:11.863] YIELD | live_v='0.210 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:12.070,0.200000000
+# [2026-02-05 16:21:12.070] YIELD | live_v='0.200 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:12.279,0.190000000
+# [2026-02-05 16:21:12.280] YIELD | live_v='0.190 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:12.488,0.180000000
+# [2026-02-05 16:21:12.488] YIELD | live_v='0.180 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:12.696,0.170000000
+# [2026-02-05 16:21:12.696] YIELD | live_v='0.170 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:12.905,0.160000000
+# [2026-02-05 16:21:12.905] YIELD | live_v='0.160 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:13.113,0.150000000
+# [2026-02-05 16:21:13.113] YIELD | live_v='0.150 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:13.320,0.140000000
+# [2026-02-05 16:21:13.320] YIELD | live_v='0.140 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:13.528,0.130000000
+# [2026-02-05 16:21:13.528] YIELD | live_v='0.130 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:13.737,0.120000000
+# [2026-02-05 16:21:13.737] YIELD | live_v='0.120 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:13.945,0.110000000
+# [2026-02-05 16:21:13.946] YIELD | live_v='0.110 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:14.153,0.100000000
+# [2026-02-05 16:21:14.153] YIELD | live_v='0.100 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:14.360,0.090000000
+# [2026-02-05 16:21:14.360] YIELD | live_v='0.090 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:14.567,0.080000000
+# [2026-02-05 16:21:14.568] YIELD | live_v='0.080 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:14.774,0.070000000
+# [2026-02-05 16:21:14.774] YIELD | live_v='0.070 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:14.983,0.060000000
+# [2026-02-05 16:21:14.983] YIELD | live_v='0.060 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:15.192,0.050000000
+# [2026-02-05 16:21:15.192] YIELD | live_v='0.050 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:15.399,0.040000000
+# [2026-02-05 16:21:15.399] YIELD | live_v='0.040 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:15.606,0.030000000
+# [2026-02-05 16:21:15.606] YIELD | live_v='0.030 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:15.813,0.020000000
+# [2026-02-05 16:21:15.813] YIELD | live_v='0.020 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:16.022,0.010000000
+# [2026-02-05 16:21:16.022] YIELD | live_v='0.010 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:16.230,0.000000000
+# [2026-02-05 16:21:16.230] YIELD | live_v='0.000 V' | progress='—' | status='Channel 0: ramping…' | done=''
+2026-02-05 16:21:16.337,0.000000000
+# [2026-02-05 16:21:16.337] YIELD | live_v='0.000 V' | progress='—' | status='Channel 0: ramping…' | done=''
+# [2026-02-05 16:21:16.338] YIELD | live_v='0.000 V' | progress='100%' | status='Channel 0: complete' | done='✅'
+# [2026-02-05 16:21:16.339] RUN END Channel 0 run_id=20260205161639

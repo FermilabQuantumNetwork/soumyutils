@@ -1,0 +1,327 @@
+Alice:
+  Channel mappings:
+    X:
+      Channels:
+      - Ch2
+      - Ch3
+      IntName: IntA
+      IntVoltage: Phase0Voltage
+    Y:
+      Channels:
+      - Ch2
+      - Ch3
+      IntName: IntA
+      IntVoltage: Phase90Voltage
+    Z:
+      Channels:
+      - Ch2
+      IntName: null
+      IntVoltage: null
+    Clk:
+    - Ch7
+  DispCompensator:
+    Compensator1:
+      Baudrate: 57600
+      CompensatorID: '1'
+      com_port: /dev/ttyUSB3
+  Interferometers:
+    IntA:
+      IP: 192.168.0.107
+      IntName: IntA
+      Out1: -1
+      Out2: -5
+      Phase0Voltage: 3.0449999999999937
+      Phase0power: 0.005575299772857143
+      Phase180Voltage: 3.5674999999999826
+      Phase180power: 0.00010471362834999999
+      Phase270Voltage: 3.7949999999999777
+      Phase270power: 0.0028431972075
+      Phase90Voltage: 3.3249999999999873
+      Phase90power: 0.0028431972075
+      V: 3.57
+      VSrcCh: 1
+      com_port: /dev/ttyACM1
+      target_port: 8819
+
+Bob:
+  Channel mappings:
+    X:
+      Channels:
+      - Ch5
+      - Ch6
+      IntName: IntC
+      IntVoltage: Phase0Voltage
+    Y:
+      Channels:
+      - Ch5
+      - Ch6
+      IntName: IntC
+      IntVoltage: Phase90Voltage
+    Z:
+      Channels:
+      - Ch5
+      IntName: null
+      IntVoltage: null
+    Clk:
+    - Ch7
+  DispCompensator:
+    Compensator1:
+      Baudrate: 57600
+      CompensatorID: '1'
+      com_port: /dev/ttyUSB4
+  Interferometers:
+    IntC:
+      IP: 192.168.0.106
+      IntName: IntB
+      Out1: -2
+      Out2: -6
+      Phase0Voltage: 3.1
+      Phase0power: 0.0005904458
+      Phase180Voltage: 3.67
+      Phase180power: 0.0017175367777777777
+      Phase270Voltage: 3.92
+      Phase270power: 0.0011574313333333334
+      Phase90Voltage: 3.41
+      Phase90power: 0.0011899726666666664
+      V: 3.67
+      VSrcCh: 1
+      com_port: null
+      target_port: 8888
+
+Charlie:
+  EDFA:
+    baud_rate: 9600
+    max_current: 1201
+    min_current: 0
+    port: /dev/ttyUSB1
+    pump_current: 200
+  Laser:
+    baud_rate: 9600
+    max_pow: 1700
+    min_pow: 600
+    port: /dev/ttyUSB0
+    power: 10
+    wavelength: 1540
+  SHG:
+    SHGController:
+      baudrate: 9600
+      com_port: /dev/ttyACM0
+      ip_addr: null
+      plotData: true
+      timeout: 0.5
+    Wgs:
+      Wg1:
+        VsrcCh: 0
+        beta: 3450
+        curr_temp: 43.5
+        id: 3822991
+        max_temp: 70
+        min_temp: 20
+      Wg2:
+        VsrcCh: 1
+        beta: 3450
+        curr_temp: 43.5
+        id: 3822990
+        max_temp: 70
+        min_temp: 20
+  TimeTagger:
+    Channels:
+      Ch2:
+        ChannelID: 2
+        Deadtime: 250000
+        DelayTime: 0
+        TriggerLevel: 0.1
+      Ch3:
+        ChannelID: 3
+        Deadtime: 250000
+        DelayTime: 11000
+        TriggerLevel: 0.04
+      Ch5:
+        ChannelID: 5
+        Deadtime: 250000
+        DelayTime: -15000
+        TriggerLevel: 0.1
+      Ch6:
+        ChannelID: 6
+        Deadtime: 250000
+        DelayTime: -23000
+        TriggerLevel: 0.06
+      Clk:
+        ChannelID: 7
+        Deadtime: 20000
+        DelayTime: 0
+        TriggerLevel: 0.1
+    DataAcquisitionTime: 0
+  Yokogawa:
+    Attenuators:
+      Atten1:
+        attenuation: 0
+        slot: 2
+      Atten2:
+        attenuation: 0
+        slot: 3
+      Atten3:
+        attenuation: 0
+        slot: 4
+    FrameController:
+      baudrate: 9600
+      ip_addr: 192.168.0.145
+      port: 50000
+      timeout: 0.5
+    Laser:
+      slot: 1
+    PowerMeter:
+      slot: 6
+    Switch:
+      slot: 5
+
+Quantum Channel:
+  Spool 1:
+    Dispersion: -787
+    ID: '1'
+    Loss: 8.5
+  Spool 2:
+    Dispersion: -817
+    ID: '2'
+    Loss: 8.8
+  Spool 3:
+    Dispersion: -794
+    ID: '3'
+    Loss: 0
+  Spool 4:
+    Dispersion: -798
+    ID: '4'
+    Loss: 0
+
+Measurement:
+  bases_to_measure:
+    ZZ:
+      Ch_pairs:
+        - [2, 5]
+      clk_channel: 7
+      Chlist: [2, 5]
+
+    ZX:
+      Ch_pairs:
+        - [2, 5]
+        - [2, 6]
+      clk_channel: 7
+      Chlist: [2, 5, 6]
+
+    ZY:
+      Ch_pairs:
+        - [2, 5]
+        - [2, 6]
+      clk_channel: 7
+      Chlist: [2, 5, 6]
+
+    XX:
+      Ch_pairs:
+        - [2, 5]
+        - [6, 2]
+        - [3, 5]
+        - [6, 3]
+      clk_channel: 7
+      Chlist: [2, 3, 5, 6]
+
+    YY:
+      Ch_pairs:
+        - [2, 5]
+        - [6, 2]
+        - [3, 5]
+        - [6, 3]
+      clk_channel: 7
+      Chlist: [2, 3, 5, 6]
+
+    XZ:
+      Ch_pairs:
+        - [2, 5]
+        - [3, 5]
+      clk_channel: 7
+      Chlist: [2, 3, 5]
+
+    YZ:
+      Ch_pairs:
+        - [2, 5]
+        - [3, 5]
+      clk_channel: 7
+      Chlist: [2, 3, 5]
+
+Analysis:
+  FittingParameters:
+    ExpectedNumPulses: 1
+    ExpectedPulseHeight: 80
+    ExpectedPulseWidth: 30
+  Histogram:
+    Binwidth: 1
+    ClickChannel: 2
+    MeasurementTime: 5
+    StartChannel: 5
+    n_bins: 1000
+  Spool 1:
+    Dispersion: 787
+    Loss: 8.5
+  Spool 2:
+    Dispersion: 817
+    Loss: 8.8
+  Spool 3:
+    Dispersion: 794
+    Loss: None
+  Spool 4:
+    Dispersion: 798
+    Loss: None
+    
+Alice_TEC:
+  SHG:
+    SHGController:
+      baudrate: 9600
+      com_port: /dev/ttyACM0
+      ip_addr: null
+      plotData: true
+      timeout: 0.5
+    Wgs:
+      Wg1:
+        VsrcCh: 0
+        beta: 3450
+        curr_temp: 43.5
+        id: 3822991
+        max_temp: 70
+        min_temp: 20
+  
+  # TimeTagger configuration for coincidence counting
+  TimeTagger:
+    Channels:
+      Ch2:
+        ChannelID: 2
+        Deadtime: 250000  # picoseconds
+        DelayTime: 0  # picoseconds - initial guess, will be auto-adjusted
+        TriggerLevel: 0.1  # Volts
+      Ch3:
+        ChannelID: 3
+        Deadtime: 250000
+        DelayTime: 0
+        TriggerLevel: 0.04
+      Ch5:
+        ChannelID: 5
+        Deadtime: 250000
+        DelayTime: -15000
+        TriggerLevel: 0.1
+      Ch6:
+        ChannelID: 6
+        Deadtime: 250000
+        DelayTime: -23000
+        TriggerLevel: 0.06
+      Clk:
+        ChannelID: 7
+        Deadtime: 20000
+        DelayTime: 0
+        TriggerLevel: 0.1
+    
+    # Coincidence measurement settings
+    CoincidenceSettings:
+      channel_1: 1  # First channel for 2-fold coincidences
+      channel_2: 2  # Second channel for 2-fold coincidences
+      coincidence_window: 150  # picoseconds - time window for coincidences
+      integration_time: 5.0  # seconds - how long to integrate counts
+    
+    DataAcquisitionTime: 5.0  # Default integration time in seconds

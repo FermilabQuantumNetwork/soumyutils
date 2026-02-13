@@ -1,0 +1,83 @@
+# Example configuration showing TimeTagger coincidence counting parameters
+# Add these parameters to your existing config_4ch.yaml
+
+Charlie:
+  # ... existing Charlie configuration ...
+  
+  SHG:
+    SHGController:
+      baudrate: 9600
+      com_port: /dev/ttyACM0
+      ip_addr: null
+      plotData: true
+      timeout: 0.5
+    Wgs:
+      Wg1:
+        VsrcCh: 0
+        beta: 3450
+        curr_temp: 43.5
+        id: 3822991
+        max_temp: 70
+        min_temp: 20
+      Wg2:
+        VsrcCh: 1
+        beta: 3450
+        curr_temp: 43.5
+        id: 3822990
+        max_temp: 70
+        min_temp: 20
+  
+  # TimeTagger configuration for coincidence counting
+  TimeTagger:
+    Channels:
+      Ch2:
+        ChannelID: 2
+        Deadtime: 250000  # picoseconds
+        DelayTime: 0  # picoseconds - initial guess, will be auto-adjusted
+        TriggerLevel: 0.1  # Volts
+      Ch3:
+        ChannelID: 3
+        Deadtime: 250000
+        DelayTime: 11000
+        TriggerLevel: 0.04
+      Ch5:
+        ChannelID: 5
+        Deadtime: 250000
+        DelayTime: -15000
+        TriggerLevel: 0.1
+      Ch6:
+        ChannelID: 6
+        Deadtime: 250000
+        DelayTime: -23000
+        TriggerLevel: 0.06
+      Clk:
+        ChannelID: 7
+        Deadtime: 20000
+        DelayTime: 0
+        TriggerLevel: 0.1
+    
+    # Coincidence measurement settings
+    CoincidenceSettings:
+      channel_1: 2  # First channel for 2-fold coincidences
+      channel_2: 5  # Second channel for 2-fold coincidences
+      coincidence_window: 1000  # picoseconds - time window for coincidences
+      integration_time: 1.0  # seconds - how long to integrate counts
+    
+    DataAcquisitionTime: 1.0  # Default integration time in seconds
+
+# Notes on TimeTagger parameters:
+# 
+# - ChannelID: Physical channel number on the TimeTagger
+# - TriggerLevel: Voltage threshold for detecting events (in Volts)
+# - Deadtime: Minimum time between consecutive events on same channel (in picoseconds)
+# - DelayTime: Software delay applied to channel (in picoseconds)
+#   * Initial guess can be 0; the script will auto-adjust to maximize coincidences
+#   * Negative values shift events earlier, positive values shift events later
+# 
+# - coincidence_window: Maximum time difference between events to count as coincidence
+#   * Typical values: 500-2000 ps depending on your detectors and setup
+#   * Smaller window = fewer accidental coincidences but requires better alignment
+# 
+# - integration_time: How long to measure coincidences at each temperature
+#   * Longer integration = better statistics but slower scan
+#   * Typical values: 0.5-5 seconds

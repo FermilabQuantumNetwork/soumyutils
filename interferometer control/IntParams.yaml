@@ -1,0 +1,92 @@
+Connection:
+  LADAq2:
+  - IntE
+  - IntF
+Interferometers:
+  IntA:
+    IntName: IntA
+    Out1: -1
+    Out2: -5
+    Phase0Voltage: 3.1
+    Phase0power: 0.0005904458
+    Phase180Voltage: 3.67
+    Phase180power: 0.0017175367777777777
+    Phase270Voltage: 3.92
+    Phase270power: 0.0011574313333333334
+    Phase90Voltage: 3.41
+    Phase90power: 0.0011899726666666664
+    V: 3.67
+    VSrcCh: 0
+  IntB:
+    IntName: IntB
+    Out1: -2
+    Out2: -6
+    Phase0Voltage: 3.1
+    Phase0power: 0.0005904458
+    Phase180Voltage: 3.67
+    Phase180power: 0.0017175367777777777
+    Phase270Voltage: 3.92
+    Phase270power: 0.0011574313333333334
+    Phase90Voltage: 3.41
+    Phase90power: 0.0011899726666666664
+    V: 3.67
+    VSrcCh: 1
+  IntC:
+    IntName: IntC
+    Out1: -3
+    Out2: -7
+    Phase0Voltage: 0.0
+    Phase0power: 0.0
+    Phase180Voltage: 0.0
+    Phase180power: 0.0
+    Phase270Voltage: 0.0
+    Phase270power: 0.0
+    Phase90Voltage: 0.0
+    Phase90power: 0.0
+    V: 0.2
+    VSrcCh: 2
+  IntD:
+    IntName: IntD
+    Out1: -3
+    Out2: -7
+    Phase0Voltage: 3.100000000000001
+    Phase0power: 0.0011844089
+    Phase180Voltage: 3.7000000000000015
+    Phase180power: 2.39562769e-06
+    Phase270Voltage: 0.0
+    Phase270power: 0.0
+    Phase90Voltage: 0.0
+    Phase90power: 0.0
+    V: 2.8
+    VSrcCh: 0
+  IntE:
+    IntName: IntE
+    Out1: 2
+    Out2: 3
+    Phase0Voltage: 2.9574999999999956
+    Phase0power: 0.001292980655
+    Phase180Voltage: 3.494999999999984
+    Phase180power: 1.570858017904762e-05
+    Phase270Voltage: 3.7249999999999788
+    Phase270power: 0.0006577415531100002
+    Phase90Voltage: 3.247499999999989
+    Phase90power: 0.0006577415531100002
+    V: 0.0
+    VSrcCh: 0
+  IntF:
+    IntName: IntF
+    Out1: 5
+    Out2: 6
+    Phase0Voltage: 0.1
+    Phase0power: 0.0005904458
+    Phase180Voltage: 0.1
+    Phase180power: 0.0017175367777777777
+    Phase270Voltage: 0.1
+    Phase270power: 0.0011574313333333334
+    Phase90Voltage: 0.1
+    Phase90power: 0.0011899726666666664
+    V: 0.0
+    VSrcCh: 1
+LADAqs:
+  LADAq2:
+    com_port: /dev/ttyACM0

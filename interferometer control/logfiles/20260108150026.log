@@ -1,0 +1,7 @@
+channel: Channel 0
+start_timestamp: 2026-01-08 15:00:26
+end_timestamp: 2026-01-08 15:01:28
+start_voltage_V: 0
+stop_voltage_V: 1.5
+step_voltage_V: 0.1
+hold_time_s: 2

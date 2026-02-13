@@ -1,0 +1,85 @@
+# run_id: 20260205152423
+# channel: Channel 0
+# created_local: 2026-02-05 15:24:23.429
+# start_voltage_V: 0
+# stop_voltage_V: 4.5
+# step_voltage_V: 0.1
+# hold_time_s: 2
+# schedule_points: 46
+# [2026-02-05 15:24:23.429] RUN START Channel 0 run_id=20260205152423
+# [2026-02-05 15:24:23.429] logfile: logfiles/20260205152423.log
+# [2026-02-05 15:24:23.429] YIELD | live_v='0.000 V' | progress='0%' | status='Channel 0: preparing…' | done=''
+# --- CSV: voltage timeline (arrived-at timestamps) ---
+datetimestamp,voltage_V
+2026-02-05 15:24:23.430,0.000000000
+# [2026-02-05 15:24:23.430] YIELD | live_v='0.000 V' | progress='—' | status='Channel 0: at start voltage' | done=''
+# [2026-02-05 15:24:23.431] Channel 0: holding at start for 2s
+# [2026-02-05 15:24:23.432] YIELD | live_v='0.000 V' | progress='0%' | status='Channel 0: holding at start…' | done=''
+# start_timestamp: 2026-02-05 15:24:23
+# [2026-02-05 15:24:25.433] Channel 0: start_timestamp=2026-02-05 15:24:23 (t1=2026-02-05 15:24:25.433)
+2026-02-05 15:24:25.540,0.000000000
+# [2026-02-05 15:24:25.540] YIELD | live_v='0.000 V' | progress='1/46' | status='Channel 0: sweeping…' | done=''
+# [2026-02-05 15:24:25.541] Channel 0: set voltage 0.1 (point 2/46)
+2026-02-05 15:24:27.563,0.100000000
+# [2026-02-05 15:24:27.563] YIELD | live_v='0.100 V' | progress='4% (2/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:29.565] Channel 0: set voltage 0.2 (point 3/46)
+2026-02-05 15:24:31.584,0.200000000
+# [2026-02-05 15:24:31.584] YIELD | live_v='0.200 V' | progress='7% (3/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:33.587] Channel 0: set voltage 0.30000000000000004 (point 4/46)
+2026-02-05 15:24:35.605,0.300000000
+# [2026-02-05 15:24:35.605] YIELD | live_v='0.300 V' | progress='9% (4/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:37.607] Channel 0: set voltage 0.4 (point 5/46)
+2026-02-05 15:24:39.627,0.400000000
+# [2026-02-05 15:24:39.627] YIELD | live_v='0.400 V' | progress='11% (5/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:41.629] Channel 0: set voltage 0.5 (point 6/46)
+2026-02-05 15:24:43.652,0.500000000
+# [2026-02-05 15:24:43.653] YIELD | live_v='0.500 V' | progress='13% (6/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:45.656] Channel 0: set voltage 0.6000000000000001 (point 7/46)
+2026-02-05 15:24:47.677,0.600000000
+# [2026-02-05 15:24:47.677] YIELD | live_v='0.600 V' | progress='15% (7/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:49.679] Channel 0: set voltage 0.7000000000000001 (point 8/46)
+2026-02-05 15:24:51.699,0.700000000
+# [2026-02-05 15:24:51.699] YIELD | live_v='0.700 V' | progress='17% (8/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:53.701] Channel 0: set voltage 0.8 (point 9/46)
+2026-02-05 15:24:55.721,0.800000000
+# [2026-02-05 15:24:55.722] YIELD | live_v='0.800 V' | progress='20% (9/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:24:57.723] Channel 0: set voltage 0.9 (point 10/46)
+2026-02-05 15:24:59.742,0.900000000
+# [2026-02-05 15:24:59.742] YIELD | live_v='0.900 V' | progress='22% (10/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:01.743] Channel 0: set voltage 1.0 (point 11/46)
+2026-02-05 15:25:03.761,1.000000000
+# [2026-02-05 15:25:03.761] YIELD | live_v='1.000 V' | progress='24% (11/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:05.762] Channel 0: set voltage 1.1 (point 12/46)
+2026-02-05 15:25:07.778,1.100000000
+# [2026-02-05 15:25:07.778] YIELD | live_v='1.100 V' | progress='26% (12/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:09.779] Channel 0: set voltage 1.2000000000000002 (point 13/46)
+2026-02-05 15:25:11.795,1.200000000
+# [2026-02-05 15:25:11.795] YIELD | live_v='1.200 V' | progress='28% (13/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:13.796] Channel 0: set voltage 1.3 (point 14/46)
+2026-02-05 15:25:15.815,1.300000000
+# [2026-02-05 15:25:15.815] YIELD | live_v='1.300 V' | progress='30% (14/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:17.818] Channel 0: set voltage 1.4000000000000001 (point 15/46)
+2026-02-05 15:25:19.833,1.400000000
+# [2026-02-05 15:25:19.833] YIELD | live_v='1.400 V' | progress='33% (15/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:21.834] Channel 0: set voltage 1.5 (point 16/46)
+2026-02-05 15:25:23.849,1.500000000
+# [2026-02-05 15:25:23.849] YIELD | live_v='1.500 V' | progress='35% (16/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:25.851] Channel 0: set voltage 1.6 (point 17/46)
+2026-02-05 15:25:27.866,1.600000000
+# [2026-02-05 15:25:27.866] YIELD | live_v='1.600 V' | progress='37% (17/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:29.867] Channel 0: set voltage 1.7000000000000002 (point 18/46)
+2026-02-05 15:25:31.890,1.700000000
+# [2026-02-05 15:25:31.890] YIELD | live_v='1.700 V' | progress='39% (18/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:33.891] Channel 0: set voltage 1.8 (point 19/46)
+2026-02-05 15:25:35.908,1.800000000
+# [2026-02-05 15:25:35.908] YIELD | live_v='1.800 V' | progress='41% (19/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:37.909] Channel 0: set voltage 1.9000000000000001 (point 20/46)
+2026-02-05 15:25:39.928,1.900000000
+# [2026-02-05 15:25:39.928] YIELD | live_v='1.900 V' | progress='43% (20/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:41.931] Channel 0: set voltage 2.0 (point 21/46)
+2026-02-05 15:25:43.948,2.000000000
+# [2026-02-05 15:25:43.948] YIELD | live_v='2.000 V' | progress='46% (21/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:45.949] Channel 0: set voltage 2.1 (point 22/46)
+2026-02-05 15:25:47.964,2.100000000
+# [2026-02-05 15:25:47.964] YIELD | live_v='2.100 V' | progress='48% (22/46)' | status='Channel 0: holding…' | done=''
+# [2026-02-05 15:25:49.966] Channel 0: set voltage 2.2 (point 23/46)

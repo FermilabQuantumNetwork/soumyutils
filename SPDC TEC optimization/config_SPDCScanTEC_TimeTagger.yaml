@@ -1,0 +1,54 @@
+Alice_TEC:
+  SHG:
+    SHGController:
+      comm_type: "udp" # "udp" or "serial" or "auto"
+      
+      # Serial settings (only used if comm_type is "serial")
+      # baudrate: 9600
+      # com_port: /dev/ttyACM0
+
+      # UDP settings (only used if comm_type is "udp")
+      ip_address: "192.168.0.178"
+      udp_port: 8888
+      
+      plotData: false
+      timeout: 0.5
+    Wgs:
+      Wg1:
+        VsrcCh: 0
+        beta: 3450
+        curr_temp: 43.5
+        id: 3822991
+        max_temp: 70
+        min_temp: 20
+  
+  # TimeTagger configuration for coincidence counting
+  TimeTagger:
+    
+    AutoDelay: 0 # whether to run the auto delay adjustment (0 = no)
+    
+    Channels:
+      Ch1:
+        ChannelID: -1
+        Deadtime: 300000  # picoseconds
+        DelayTime: 0  # picoseconds - initial guess, will be auto-adjusted
+        TriggerLevel: -0.09  # Volts
+      Ch2:
+        ChannelID: -2
+        Deadtime: 300000
+        DelayTime: 0
+        TriggerLevel: -0.09
+      Clk:
+        ChannelID: 4
+        Deadtime: 0
+        DelayTime: 0
+        TriggerLevel: 0.1
+    
+    # Coincidence measurement settings
+    CoincidenceSettings:
+      channel_1: 0  # First channel for 2-fold coincidences
+      channel_2: 1  # Second channel for 2-fold coincidences
+      coincidence_window: 100  # picoseconds - time window for coincidences
+      #integration_time: 5.0  # seconds - how long to integrate counts
+    
+    DataAcquisitionTime: 10.0  # Default integration time in seconds
